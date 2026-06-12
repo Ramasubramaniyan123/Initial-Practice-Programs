@@ -1,0 +1,16 @@
+import java.util.Scanner;
+public class Chocolate{
+public static void main(String[]args){
+Scanner scan=new Scanner(System.in);
+int a=scan.nextInt();
+int b=scan.nextInt();
+if(a>b){
+	System.out.println(b);
+}
+else{
+	int extra=b-a;
+	int earning=extra*2;
+	System.out.println(earning+a);
+}
+}
+}

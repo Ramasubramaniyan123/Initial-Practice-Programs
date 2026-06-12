@@ -1,0 +1,7 @@
+public class Inc{
+public static void (String[]args)
+{
+	int a=5;
+	System.out.println(2+a++);
+}
+}
